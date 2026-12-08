@@ -155,6 +155,10 @@
 <li>Three actions are needed to switch all peripheral devices, as opposed to one action with a KVM.</li>
 <li>I still need to manually reconnect other peripheral devices, e.g. web camera.</li>
 </ul>
+<h2 id="switching-usb-peripherals">Switching USB peripherals</h2>
+<p>Since writing this post, I&rsquo;ve added a USB switch to my setup to share my webcam between my Macs. You can see how I mounted it in my <a href="/posts/cable-management-for-standing-desk/">standing desk cable management post</a>.</p>
+<p>One thing is still inconvenient: the monitor, keyboard, and mouse may already be connected to the right Mac while the webcam is still connected to the other one.</p>
+<p>That&rsquo;s where my app, <a href="https://hypertray.app/">HyperTray</a>, comes in handy. Add a USB Device Monitor and select your webcam, microphone, or USB dongle. You can then tell at a glance whether those devices are connected to the Mac you&rsquo;re using, without opening a video call app to check. It&rsquo;s free and open source.</p>
 <h2 id="final-thoughts">Final thoughts</h2>
 <p>It has some limitations, but if you have a keyboard and mouse that support multiple connected devices, as well as a monitor, you won&rsquo;t need a special KVM switch to switch between computers.</p>
 <p>Thank you for reading this!</p>]]></content:encoded>
@@ -223,6 +227,7 @@ Otherwise check if your monitor supports DDC protocol and ensure Accessibility i
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">cmd - f2 : /Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay set -ddc=25 -vcp=inputSelect
 </span></span><span class="line"><span class="cl">cmd - f1 : /Applications/BetterDisplay.app/Contents/MacOS/BetterDisplay set -ddc=18 -vcp=inputSelect
 </span></span></code></pre></div><p>And that&rsquo;s it! Now you can switch input source using hotkeys <code>CMD + F1/F2</code>.</p>
+<p>If you also share a USB webcam or microphone between your Macs, keep in mind that changing the monitor input doesn&rsquo;t switch those devices. With <a href="https://hypertray.app/">HyperTray</a>, my free macOS menu bar app, you can check which USB devices are connected before joining a call.</p>
 <h2 id="further-reading">Further reading</h2>
 <p>If you found this setup useful, you may also be interested in my guide on <a href="/posts/how-to-use-3-computers-without-kvm/">How to Use 3 Computers with One Monitor, Keyboard and Mouse – Without a KVM Switch</a>.</p>]]></content:encoded>
     </item>

@@ -27,7 +27,7 @@
 <p><a href="https://www.raycast.com/alikhil/singularityapp">Raycast Plugin for SingularityApp</a> - opinionated Raycast plugin for <a href="https://singularity-app.com/">SingularityApp</a> with features like quick task creation, task lists, zen mode.</p>
 </li>
 <li>
-<p><a href="https://hypertray.app">HyperTray</a> - Ultimate macOS menu bar customization and automatization tool.</p>
+<p><a href="https://hypertray.app/">HyperTray</a> - a free, open-source macOS menu bar app written in Swift. It monitors USB device connections, website uptime, and ping latency, and displays the output of custom shell scripts.</p>
 </li>
 </ul>
 <h2 id="open-source-contributions">Open Source Contributions</h2>

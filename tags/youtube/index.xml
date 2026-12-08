@@ -6,11 +6,12 @@
     <description>Recent content in Youtube on alikhil</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <managingEditor>Alik Khilazhev</managingEditor><atom:link href="https://alikhil.dev/tags/youtube/index.xml" rel="self" type="application/rss+xml" />
+    <managingEditor>Alik Khilazhev</managingEditor>
+    <lastBuildDate>Sun, 11 Oct 2026 18:30:00 +0200</lastBuildDate><atom:link href="https://alikhil.dev/tags/youtube/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>How to Avoid YouTube Ads Using MikroTik and a VPN</title>
       <link>https://alikhil.dev/posts/how-to-avoid-youtube-ads-using-mikrotik-and-vpn/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 11 Oct 2026 18:30:00 +0200</pubDate>
       <author>Alik Khilazhev</author>
       <guid>https://alikhil.dev/posts/how-to-avoid-youtube-ads-using-mikrotik-and-vpn/</guid>
       <description>How I got around YouTube ads without paying for Premium by routing YT traffic through a VPN on my MikroTik router.</description>
